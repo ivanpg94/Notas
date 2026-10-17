@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "id": "nelkano.notes",
+  "name": "Notas",
+  "version": "0.1.0",
+  "sdkVersion": "0.2.0",
+  "platforms": [
+    "android",
+    "jvm-desktop"
+  ],
+  "entry": "src/index.js",
+  "bundledByDefault": false,
+  "dependencies": [],
+  "capabilities": [
+    "storage.private.cas",
+    "modules.hooks"
+  ],
+  "files": [
+    "src/index.js",
+    "assets/notes.png"
+  ],
+  "consumes": [
+    {
+      "provider": "nelkano.control-editor",
+      "hook": "system-buttons",
+      "version": "1.0.0",
+      "optional": true
+    }
+  ]
+}
